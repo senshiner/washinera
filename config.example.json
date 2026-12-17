@@ -1,0 +1,15 @@
+{
+  "botName": "washinera",
+  "ownerNumbers": [
+    "08xxxxxxxxxx"
+  ],
+  "phoneNumber": "08xxxxxxxxxx",
+  "prefix": ".",
+  "allowSelfCommands": false,
+  "pairingCode": "",
+  "botPhotoUrl": "",
+  "downloaderCobaltApiUrl": "",
+  "downloaderCobaltApiKey": "",
+  "ytdlpPath": "yt-dlp",
+  "rpgOwnerOnly": false
+}

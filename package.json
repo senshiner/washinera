@@ -1,0 +1,25 @@
+{
+  "author": "Senshiner",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.2.2",
+    "pino": "^10.4.0",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.35.6"
+  },
+  "description": "WhatsApp bot by Senshiner",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "keywords": [
+    "whatsapp-bot"
+  ],
+  "main": "src/index.js",
+  "name": "washinera",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/runtime/config.js && node --check src/lib/db.js && node --check src/commands/index.js && node --check src/runtime/handler.js && node --check src/runtime/rate_limit.js && node --check src/lib/rpg.js && node --check src/lib/sticker.js && node --check src/lib/ui.js && node --check src/lib/downloader.js && node --check src/lib/pokemon.js && node --check src/lib/profile_photos.js && node --check src/lib/voice_note.js && node --check src/lib/api_log.js && node --check src/lib/upscale.js",
+    "test": "node --test"
+  },
+  "type": "commonjs",
+  "version": "0.1.0"
+}
